@@ -15,6 +15,10 @@ We will probably provide a package installer in the near future (for a more matu
 
 ### Current status
 
+
+![Validate model prediction using the GUI](https://github.com/sollan/slip_detector/blob/master/intro_pic.png)
+
+
 In Action - Validation, the user can
 - import the csv output from a DeepLabCut model (or a spreadsheets containing the same header and column structures as a DLC output file), 
 - have a frame-by-frame comparison of the model-predicted bodypart location alongside the original video,
