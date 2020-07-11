@@ -11,7 +11,7 @@ pip install -r requirements.txt
 python ./wx_app.py
 ```
 
-We will probably provide a package installer in the near future (for a more complete version).
+We will probably provide a package installer in the near future (for a more mature version).
 
 ### Current status
 
