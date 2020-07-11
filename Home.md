@@ -2,9 +2,13 @@
 
 An add-on for DeepLabCut-assisted behavioral analysis.
 
+- [[How to get started | intro]]
+- [[Validating DLC output | intro]]
+
+
 ***
 
-### How to get started
+### [How to get started](intro)
 
 From command line:
 ```bash
