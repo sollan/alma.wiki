@@ -1,6 +1,3 @@
-
-# Functions
-
 In Action - Validation:
 - import the csv output from a DeepLabCut model (or a spreadsheets containing the same header and column structures as a DLC output file),
 - select the slip prediction algorithm (**threshold**: focus on data that exceeds a y-axis lowerbound; **deviation**: directly estimate peaks using raw location values; **baseline**: detect peaks based on the asymmetric least squares baseline),
