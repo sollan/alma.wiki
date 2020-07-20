@@ -3,5 +3,5 @@
 An add-on for DeepLabCut-assisted behavioral analysis.
 
 - [[Installation | Installation]]
-- [[Functions | Functions]]
+- [[Usage | Usage]]
 - [[Features Under Development | Coming soon]]
