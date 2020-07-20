@@ -2,6 +2,6 @@
 
 An add-on for DeepLabCut-assisted behavioral analysis.
 
-- [[Installation | Installation]]
-- [[Usage | Usage]]
-- [[Features Under Development | Coming soon]]
+- [[Installation | 1. Installation]]
+- [[Usage | 2. Usage]]
+- [[Features currently in development | 3. In development]]
