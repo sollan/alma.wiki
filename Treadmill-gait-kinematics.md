@@ -1,5 +1,3 @@
-## Treadmill kinematics analysis
-
 Based on bodypart coordinates (labelled for multiple joints on one limb, e.g., iliac crest, hip, knee, ankle, MTP joint, and toe) predicted by a markerless pose tracking program such as DeepLabCut, automatically extract kinematic parameters. 
 
 ![](https://github.com/sollan/alma/blob/master/Screenshots/DLC%20labeling.PNG)
