@@ -1,4 +1,4 @@
-## Ladder rung footfall analysis
+# Ladder rung footfall analysis
 
 Based on bodypart coordinates (limb endpoint, e.g., toe) predicted by a markerless pose tracking program such as DeepLabCut, automatically detect footfalls during the ladder rung experiment. Mid-footfall, start, end, and duration of each detected footfall, as well as the depth (calculated in pixel as mid-footfall location minus the average location of start and end of the footfall), are extracted using the csv file containing continuous bodypart coordinates. 
 
