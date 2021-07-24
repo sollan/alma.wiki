@@ -4,7 +4,7 @@ Two types of rodent behavioral analysis are supported in the toolbox:
 
 1. [[Ladder rung footfall analysis | Ladder rung footfall analysis]]
 
-2. [[Treadmill kinematics analysis | Treadmill kinematics analysis]]
+2. [[Treadmill gait kinematics | Treadmill gait kinematics]]
 
 Note: for both analysis, you need to have the bodypart coordinate data, either from DeepLabCut (validated format) or another system. For ladder rung footfall / slip analysis, you need the video recordings in addition for validating the output. 
 
