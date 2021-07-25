@@ -6,10 +6,23 @@ Based on bodypart coordinates (limb endpoint, e.g., toe) predicted by a markerle
 
 1. Import the csv output from a DeepLabCut model including the estimated bodypart coordinates (or a spreadsheets containing the same header and column structures as a DLC output file). The file should contain at least the coordinates of the limb endpoints (paw / toe) for which you want to analyze the footfalls / slips. 
 
-2. Select the slip prediction algorithm (**threshold**: focus on data that exceeds a y-axis lowerbound; **deviation**: directly estimate peaks using raw location values; **baseline**: detect peaks based on the asymmetric least squares baseline).
+2. Select the slip prediction algorithm:
+
+> **Threshold**: If there is a known spatial threshold of the ladder (y coordinate location), the threshold value can be set in the config.yaml file, so that footfalls detection will only be performed on bodypart coordinates that fall under the threshold. 
+>
+>
+> **Deviation**: The basic method, applying a peak detection function to coordinate data with minimal preprocessing.
+>
+>
+> **Baseline**: Apply an asymmetric least squares baseline to the data to filter out noise and distortion, before detecting footfalls.
 
 
-3. Select the bodyparts to analyze. 
+3. Select the bodyparts to analyze and choose a method for the analysis. 
+
+![](https://github.com/sollan/alma/blob/master/Screenshots/Ladder%20rung%20selection%20page.png)
+
+_(Select the bodyparts relevant for the experimental design, e.g., hindlimbs only. 
+Select the method for the analysis. )_
 
 4. The predicted footfalls are then sorted, so that you can validate the prediction by skimming through the results alongside the video frames corresponding to the footfalls / slips, alter their starting and ending times for duration and depth calculation, or add additional footfalls / slips that the program missed, based on coordinate graphs. Zoom in/out of the displayed video frame or coordinate graphs for a clearer view. You should _always_ mark a mistake as footfall before marking its on- and offset times!
 
