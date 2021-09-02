@@ -1,8 +1,12 @@
-Based on bodypart coordinates (labelled for multiple joints on one limb, e.g., iliac crest, hip, knee, ankle, MTP joint, and toe) predicted by a markerless pose tracking program such as DeepLabCut, automatically extract kinematic parameters. 
+Based on bodypart coordinates predicted by a markerless pose tracking program such as DeepLabCut, automatically extract kinematic parameters for treadmill or spontaneous overground walk experiments. 
+
+In a treadmill set-up, the program assumes (at least) labels of one hind limb: iliac crest, hip, knee, ankle, MTP joint (mtp), and toe. 
+
+In a spontaneous walking set-up, the program assumes (at least) labels of left and right hind limbs: crestL / crestR, hipL / hipR, kneeL / kneeR, ankleL/ankleR, mtpL / mtpR, and toeL / toeR. 
 
 ![](https://github.com/sollan/alma/blob/master/Screenshots/DLC%20labeling.PNG)
 
-1. Import the csv output from a DeepLabCut model including the estimated bodypart coordinates (or a spreadsheets containing the same header and column structures as a DLC output file). The file should contain the coordinates of joints on one hind limb, labelled "toe", "mtp", "ankle", "knee", "hip", and "iliac crest". (*We are working on additional features to include kinematic analysis with different setups, including front limb and tail, as well as to adapt the program to data in other formats, e.g., when the bodyparts are named differently, and experimental conditions, e.g., spontaneous kinematics without treadmill.)
+1. Import the csv output from a DeepLabCut model including the estimated bodypart coordinates (or a spreadsheets containing the same header and column structures as a DLC output file). The file should contain the coordinates of joints on one hind limb, labelled "toe", "mtp", "ankle", "knee", "hip", and "iliac crest". (*We are working on additional features to include kinematic analysis with different setups, including front limb and tail, as well as to adapt the program to data in other formats, e.g., when the bodyparts are named differently, and experimental conditions, e.g., spontaneous kinematics without treadmill [**the spontaneous walk functions are currently being tested**].)
 
 2. Alternatively, select a folder that contains multiple csv files that contain the estimated bodypart coordinates in the appropriate format, for data obtained with the _same_ experimental setup (most importantly, distance from camera, and - if using semi-automated mode - treadmill speed). 
 
